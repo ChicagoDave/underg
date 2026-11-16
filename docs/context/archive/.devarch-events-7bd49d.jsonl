@@ -1,0 +1,2 @@
+{"ts":"2026-11-16T07:13:28Z","kind":"hook","source":"session-start","msg":"Session 7bd49d started on main","detail":"previous session COMPLETE","branch":"main","session":"7bd49d","gate":"session-init","budget":"0/0"}
+{"ts":"2026-11-16T07:13:31Z","kind":"hook","source":"session-finalize","msg":"Session ended — event log archived","detail":"7bd49d","branch":"main","session":"7bd49d","gate":"session-init","budget":"0/0"}
